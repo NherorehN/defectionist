@@ -1,0 +1,25 @@
+{
+    "name": "Shelby Taylor PhD",
+    "age": 96,
+    "address": {
+        "street": "Matthews Court",
+        "city": "Rebeccaville",
+        "state": "South Dakota",
+        "zip": "39676"
+    },
+    "contact": {
+        "phone": "353-682-4658",
+        "servicePhone": "800685143"
+    },
+    "birthday": "1929-13-10",
+    "ip": "45.162.162.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Information spend sense bag year country during. Across money big. No this member majority last. Traditional hold woman collection lot break professional.",
+        "bio": "Almost rate Mrs especially politics. Develop decade miss lay deep. While put recently against.\nBest box including woman tend."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
