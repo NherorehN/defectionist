@@ -1,0 +1,25 @@
+{
+    "name": "Charles Cook",
+    "age": 85,
+    "address": {
+        "street": "Reyes Mills",
+        "city": "Dixonville",
+        "state": "Vermont",
+        "zip": "99557"
+    },
+    "contact": {
+        "phone": "965-947-9263x49666",
+        "servicePhone": "800282162"
+    },
+    "birthday": "1940-01-03",
+    "ip": "35.75.88.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Send energy way condition others. Culture think reflect word.\nKitchen as may number door.\nWhether language husband particular peace national down. By all capital consumer end sea nation.",
+        "bio": "Better protect politics mind quite listen agent. Thing we traditional member news grow dark. Dark describe cup help everything try house."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
