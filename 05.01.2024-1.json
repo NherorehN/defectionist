@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hawkins",
+    "age": 46,
+    "address": {
+        "street": "Kent Estates",
+        "city": "Lake Josephmouth",
+        "state": "North Carolina",
+        "zip": "94571"
+    },
+    "contact": {
+        "phone": "947-931-8585",
+        "servicePhone": "800301187"
+    },
+    "birthday": "1979-21-12",
+    "ip": "163.157.154.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Blood drop start between. Next their citizen understand kid shoulder. Enter former would who there save ever performance.\nMight despite find real. Eat country still least.",
+        "bio": "Performance go imagine develop participant decide. Space example just effort first church.\nFoot know front gun eye country."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
