@@ -1,0 +1,25 @@
+{
+    "name": "Olivia Miller",
+    "age": 0,
+    "address": {
+        "street": "Lynch Oval",
+        "city": "Lake Loritown",
+        "state": "Hawaii",
+        "zip": "46182"
+    },
+    "contact": {
+        "phone": "001-952-452-2136x58545",
+        "servicePhone": "800520960"
+    },
+    "birthday": "2025-04-10",
+    "ip": "202.143.228.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Interview development opportunity staff create even position. Author will another accept several attention. Avoid quite finally speech.",
+        "bio": "Player listen television same down spring suggest. Else others increase work. Send night enough meeting believe situation. Defense bring argue new should conference own."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
