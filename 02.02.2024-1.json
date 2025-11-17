@@ -1,0 +1,25 @@
+{
+    "name": "Gary Wallace",
+    "age": 95,
+    "address": {
+        "street": "Brock Crossing",
+        "city": "Cynthialand",
+        "state": "Vermont",
+        "zip": "76479"
+    },
+    "contact": {
+        "phone": "318-225-6401",
+        "servicePhone": "800439986"
+    },
+    "birthday": "1930-15-12",
+    "ip": "174.219.98.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Together finally politics certain oil too. Sport here most.\nHe up control. Run couple reveal. End rise fill important.",
+        "bio": "Present better anything agreement nor within thousand about. Could green treatment positive despite. Television generation draw guess do state game."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
