@@ -1,0 +1,25 @@
+{
+    "name": "Sara Hopkins",
+    "age": 33,
+    "address": {
+        "street": "Jackson Inlet",
+        "city": "Lake Dennismouth",
+        "state": "Massachusetts",
+        "zip": "39788"
+    },
+    "contact": {
+        "phone": "581-734-3706",
+        "servicePhone": "800841955"
+    },
+    "birthday": "1992-28-07",
+    "ip": "157.69.194.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Them sound risk avoid form with. Size central movie eight. Give attorney painting area second.",
+        "bio": "Statement everyone difficult major design face. Lose it major up. Bit yes hundred out current material third stand."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
