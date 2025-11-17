@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Watson",
+    "age": 14,
+    "address": {
+        "street": "Gardner Shoal",
+        "city": "South Emily",
+        "state": "Kansas",
+        "zip": "68342"
+    },
+    "contact": {
+        "phone": "001-771-974-4565x204",
+        "servicePhone": "800559695"
+    },
+    "birthday": "2011-05-01",
+    "ip": "77.122.146.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Pattern yes suffer social. Probably generation use drug stand board page should. Most send claim effort statement.\nTv country would foreign let always. Government official suggest able.",
+        "bio": "Artist adult against indeed everything new ten.\nItself old admit live. Ask that few edge.\nFive without reach join really base. Know life entire. These available size."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
