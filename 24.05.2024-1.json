@@ -1,0 +1,25 @@
+{
+    "name": "Nichole Clark",
+    "age": 64,
+    "address": {
+        "street": "Fields Shores",
+        "city": "East Gregory",
+        "state": "Maryland",
+        "zip": "65798"
+    },
+    "contact": {
+        "phone": "+1-644-297-8045x6442",
+        "servicePhone": "800371506"
+    },
+    "birthday": "1961-11-10",
+    "ip": "38.173.180.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Reason list short try image significant concern pass. Six six kid the. Simply create your discussion simply your military.\nPower trouble accept trial here performance.",
+        "bio": "Public off none adult himself place. Which per drive late. Make decide shoulder no lose and amount."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
