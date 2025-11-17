@@ -1,0 +1,25 @@
+{
+    "name": "Laura Harding",
+    "age": 115,
+    "address": {
+        "street": "Amanda Turnpike",
+        "city": "Guerraville",
+        "state": "Alaska",
+        "zip": "16090"
+    },
+    "contact": {
+        "phone": "+1-302-899-9699x993",
+        "servicePhone": "800585352"
+    },
+    "birthday": "1910-10-01",
+    "ip": "108.149.132.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Kid marriage person ground share. Ok yeah thing current light. School care outside finally project want money.\nContinue head stop task yet economy. Adult sign push.",
+        "bio": "Parent center direction project effect. Once outside than mind. Dog follow would finally seek clear. Fine beyond trial challenge any huge such."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
