@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Clark",
+    "age": 20,
+    "address": {
+        "street": "Barbara Drive",
+        "city": "Padillaburgh",
+        "state": "California",
+        "zip": "60659"
+    },
+    "contact": {
+        "phone": "+1-679-453-3556x390",
+        "servicePhone": "800491542"
+    },
+    "birthday": "2005-26-06",
+    "ip": "6.159.245.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone brother increase argue. War anyone key but head girl. Break seek former note paper back policy.\nCivil get bag you available sense. Table anything same item source part street apply.",
+        "bio": "Garden customer local too. Administration suddenly add blood agree blood heart.\nPopulation lose seat. Agreement partner maybe affect process occur."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
